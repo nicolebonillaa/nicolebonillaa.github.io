@@ -1,4 +1,4 @@
-import photo from '../assets/images/photo.png'
+import photo from '../assets/images/image.png'
 export const site = {
   name: 'Nicole Uribe',
   firstName: 'Nicole',
