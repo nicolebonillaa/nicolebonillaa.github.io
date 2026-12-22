@@ -1,15 +1,12 @@
-// Site-wide details. Edit these and the whole site updates.
-
+import photo from '../assets/images/photo.png'
 export const site = {
   name: 'Nicole Uribe',
   firstName: 'Nicole',
   email: 'nicolebu178@gmail.com',
   github: 'https://github.com/nicolebonillaa',
   linkedin: 'https://www.linkedin.com/in/nicoleurribe/',
-  // Put your resume PDF at public/resume.pdf
   resume: '/resume.pdf',
-  // Put your photo at public/images/photo.jpg, then set photo to '/images/photo.jpg'
-  photo: '/src/assets/images/image.png',
+  photo: photo,
   photoAlt: 'Nicole Uribe smiling',
   intro:
   "Computer science student at CSUN, graduating May 2027. I want to use what I've learned to build tools that make healthcare easier for people.",
